@@ -1,0 +1,38 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+venv/
+env/
+
+# Notebook caches
+.ipynb_checkpoints/
+
+# Reverse-engineering source/reference files
+8_well_plate_original.stl
+reverse_engineering.ipynb
+reverse_engineering_check.ipynb
+
+# Local editor/project metadata
+.idea/
+.vscode/
+
+# Fusion/CAD temporary and backup files
+*.bak
+*.backup
+*.tmp
+*.temp
+*.log
+*.f3d~
+*.step~
+*.stl~
+
+# Generated scratch/export folders
+tmp/
+temp/
+exports/tmp/
