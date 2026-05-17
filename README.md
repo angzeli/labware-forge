@@ -40,9 +40,7 @@ The files are intended as editable research tooling, not certified commercial la
 python3 -m py_compile path/to/script.py
 ```
 
-- Designs are parameterized in millimetres.
-- Opentrons-related layouts should be checked against the matching labware JSON and physical deck constraints before use.
-- The NMR rack script embeds the extracted `greenaway_48_wellplate_3750ul.json` layout values, so it does not require the JSON file at runtime.
+- Designs are parameterised in millimetres.
 
 ## ⚠️ Academic Use Notes
 
