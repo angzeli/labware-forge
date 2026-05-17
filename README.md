@@ -24,11 +24,12 @@ The files are intended as editable research tooling, not certified commercial la
     └── 48_well_plate.stl
 ```
 
-- `8_well_plate/`: Fusion script and generated CAD/export files for the 8-well vial holder.
-- `48_well_plate/`: Fusion script and generated CAD/export files for the 48-well plate geometry.
-- `48_well_nmr_rack/`: Fusion script for a 48-position 5 mm NMR tube rack using embedded Opentrons-style well coordinates.
+- `8_well_plate/`: Fusion script and generated CAD/export files for the 8-well vial holder, campatible with OT-2 platform.
+- `48_well_plate/`: Fusion script and generated CAD/export files for the 48-well plate geometry, campatible with OT-2 platform.
+- `48_well_nmr_rack/`: Fusion script for a 48-position 5 mm NMR tube rack, campatible with OT-2 platform.
 - `docs/`: design rationale, printing guidance, and Fusion workflow notes.
 - `*.stl` and `*.f3d`: printable/exported geometry and editable Fusion design files that are intentionally kept in the repo.
+- `*.png`: Exported render previews, screenshots, and visual references for the Fusion design.
 
 ## 🛠️ Compatibility
 
